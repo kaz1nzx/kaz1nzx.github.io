@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kauã Dias — Desenvolvedor Full Stack</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- Canvas for particles -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>KD<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#sobre" class="nav-link">Sobre</a></li>
+        <li><a href="#habilidades" class="nav-link">Habilidades</a></li>
+        <li><a href="#projetos" class="nav-link">Projetos</a></li>
+        <li><a href="#formacao" class="nav-link">Formação</a></li>
+        <li><a href="#contato" class="nav-link">Contato</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="hero-greeting fade-up">Olá, eu sou</p>
+          <h1 class="hero-name fade-up">
+            Kauã<br/><span class="glow-text">Dias</span>
+          </h1>
+          <p class="hero-title fade-up">
+            Desenvolvedor Full Stack Intermediário
+          </p>
+          <p class="hero-desc fade-up">
+            Apaixonado por transformar ideias em código robusto. Especializado em Java, Spring Boot e React, construindo soluções que conectam back-end e front-end com elegância e performance.
+          </p>
+          <div class="hero-btns fade-up">
+            <a href="#projetos" class="btn btn-primary">
+              <span>Ver Projetos</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#contato" class="btn btn-secondary">Contato</a>
+          </div>
+          <div class="hero-stats fade-up">
+            <div class="stat">
+              <span class="stat-num">2+</span>
+              <span class="stat-label">Anos estudando</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <span class="stat-num">10+</span>
+              <span class="stat-label">Projetos</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <span class="stat-num">7+</span>
+              <span class="stat-label">Tecnologias</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual fade-up">
+          <div class="profile-ring">
+            <div class="profile-ring-inner">
+              <div class="profile-placeholder">
+                <img src="foto.png" alt="Foto de Kauã Dias">
+              </div>
+            </div>
+            <div class="ring-orbit ring-orbit-1">
+              <div class="orbit-dot"></div>
+            </div>
+            <div class="ring-orbit ring-orbit-2">
+              <div class="orbit-dot"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE SECTION -->
+  <section class="sobre" id="sobre">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title reveal">Sobre Mim</h2>
+        <div class="title-underline"></div>
+      </div>
+      <div class="sobre-content">
+        <div class="sobre-text reveal">
+          <p>
+            Sou um desenvolvedor apaixonado por tecnologia e inovação, cursando Técnico em Análise e Desenvolvimento de Sistemas pelo SENAI. Minha jornada começou com curiosidade genuína sobre como as coisas funcionam, e evoluiu para uma profunda dedicação em criar soluções robustas e elegantes.
+          </p>
+          <p>
+            Especializado em desenvolvimento full stack, combino conhecimento sólido de backend com experiência prática em front-end. Trabalho com Java e Spring Boot no servidor, e React no cliente, sempre buscando performance, segurança e experiência do usuário excepcional.
+          </p>
+          <p>
+            Meus principais interesses são arquitetura de software, otimização de performance e criação de interfaces intuitivas. Busco constantemente aprender novas tecnologias e aprimorar minhas habilidades para entregar produtos de qualidade.
+          </p>
+        </div>
+        <div class="sobre-stats reveal">
+          <div class="info-card">
+            <h3>Formação</h3>
+            <p>Técnico em Análise e Desenvolvimento de Sistemas — SENAI</p>
+          </div>
+          <div class="info-card">
+            <h3>Foco</h3>
+            <p>Backend robusto e Frontend intuitivo</p>
+          </div>
+          <div class="info-card">
+            <h3>Metodologia</h3>
+            <p>Clean Code, SOLID e Boas Práticas</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HABILIDADES SECTION -->
+  <section class="habilidades" id="habilidades">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title reveal">Habilidades</h2>
+        <div class="title-underline"></div>
+      </div>
+      <div class="habilidades-grid">
+        <div class="habilidades-category reveal">
+          <h3 class="category-title">Linguagens</h3>
+          <div class="skills-list">
+            <div class="skill-card">
+              <span class="skill-name">Java</span>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width: 85%"></div>
+              </div>
+            </div>
+            <div class="skill-card">
+              <span class="skill-name">JavaScript</span>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width: 80%"></div>
+              </div>
+            </div>
+            <div class="skill-card">
+              <span class="skill-name">TypeScript</span>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width: 70%"></div>
+              </div>
+            </div>
+            <div class="skill-card">
+              <span class="skill-name">HTML5</span>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width: 90%"></div>
+              </div>
+            </div>
+            <div class="skill-card">
+              <span class="skill-name">CSS3</span>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width: 88%"></div>
+              </div>
+            </div>
+            <div class="skill-card">
+              <span class="skill-name">SQL</span>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width: 75%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="habilidades-category reveal">
+          <h3 class="category-title">Frameworks & Ferramentas</h3>
+          <div class="tools-grid">
+            <div class="tool-badge">
+              <span class="tool-icon">⚙️</span>
+              <span>Spring Boot</span>
+            </div>
+            <div class="tool-badge">
+              <span class="tool-icon">⚛️</span>
+              <span>React</span>
+            </div>
+            <div class="tool-badge">
+              <span class="tool-icon">📦</span>
+              <span>Git</span>
+            </div>
+            <div class="tool-badge">
+              <span class="tool-icon">🐙</span>
+              <span>GitHub</span>
+            </div>
+            <div class="tool-badge">
+              <span class="tool-icon">🔧</span>
+              <span>VS Code</span>
+            </div>
+            <div class="tool-badge">
+              <span class="tool-icon">💻</span>
+              <span>REST API</span>
+            </div>
+            <div class="tool-badge">
+              <span class="tool-icon">🗄️</span>
+              <span>MySQL</span>
+            </div>
+            <div class="tool-badge">
+              <span class="tool-icon">📊</span>
+              <span>Postman</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETOS SECTION -->
+  <section class="projetos" id="projetos">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title reveal">Projetos</h2>
+        <div class="title-underline"></div>
+      </div>
+      
+      <div class="filtro-container reveal">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="java">Java</button>
+        <button class="filter-btn" data-filter="javascript">JavaScript</button>
+        <button class="filter-btn" data-filter="html">HTML</button>
+        <button class="filter-btn" data-filter="python">Python</button>
+      </div>
+
+      <div class="projetos-grid" id="projetosGrid">
+        <div class="loading-skeleton reveal">
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+        </div>
+      </div>
+
+      <div class="projetos-empty" id="projetosEmpty" style="display: none;">
+        <p>Nenhum projeto encontrado para este filtro.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMAÇÃO SECTION -->
+  <section class="formacao" id="formacao">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title reveal">Formação</h2>
+        <div class="title-underline"></div>
+      </div>
+      
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-date">2025 - Presente</div>
+            <h3 class="timeline-title">Técnico em Análise e Desenvolvimento de Sistemas</h3>
+            <p class="timeline-place">SENAI — Itapetininga</p>
+            <p class="timeline-desc">
+              Formação em desenvolvimento de sistemas, programação em Java, desenvolvimento web, banco de dados e metodologias ágeis. Foco em criar soluções robustas e escaláveis.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-date">2020 - 2023</div>
+            <h3 class="timeline-title">Ensino Médio</h3>
+            <p class="timeline-place">Escola Estadual</p>
+            <p class="timeline-desc">
+              Conclusão do ensino médio com destaque em disciplinas de ciências e tecnologia, fornecendo base sólida para o desenvolvimento técnico.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-date">2023 - Presente</div>
+            <h3 class="timeline-title">Aprendizado Contínuo</h3>
+            <p class="timeline-place">Autodidatismo e Cursos Online</p>
+            <p class="timeline-desc">
+              Dedicado a expandir conhecimentos em arquitetura de software, padrões de design, cloud computing e novas tecnologias através de cursos, projetos práticos e contribuições open source.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO SECTION -->
+  <section class="contato" id="contato">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title reveal">Contato</h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="contato-content">
+        <div class="contato-intro reveal">
+          <p>Abaixo estão minhas redes sociais e contato!</p>
+        </div>
+
+        <div class="contato-cards">
+          <a href="mailto:kauaadias2008@gmail.com" class="contact-card reveal">
+            <div class="contact-card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div class="contact-card-text">
+              <p class="contact-card-label">Email</p>
+              <p class="contact-card-value">kauaadias2008@gmail.com</p>
+            </div>
+            <svg class="contact-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+
+          <a href="https://github.com/kaz1nzx" class="contact-card reveal" target="_blank" rel="noopener noreferrer">
+            <div class="contact-card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v 3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+            </div>
+            <div class="contact-card-text">
+              <p class="contact-card-label">GitHub</p>
+              <p class="contact-card-value">kaz1nzx</p>
+            </div>
+            <svg class="contact-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+
+          <a href="https://www.linkedin.com/in/kauanogueiraa/" class="contact-card reveal" target="_blank" rel="noopener noreferrer">
+            <div class="contact-card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </div>
+            <div class="contact-card-text">
+              <p class="contact-card-label">LinkedIn</p>
+              <p class="contact-card-value">Kauã Augusto Dias</p>
+            </div>
+            <svg class="contact-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+
+          <a href="https://wa.me/5515996656570" class="contact-card reveal" target="_blank" rel="noopener noreferrer">
+            <div class="contact-card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+            </div>
+            <div class="contact-card-text">
+              <p class="contact-card-label">WhatsApp</p>
+              <p class="contact-card-value">(15) 99665-6570</p>
+            </div>
+            <svg class="contact-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="contact-cta reveal">
+          <div class="cta-card">
+            <div class="cta-status">
+              <span class="status-dot"></span>
+              <span>Disponível para oportunidades</span>
+            </div>
+            <h3>Pronto para o próximo desafio</h3>
+            <p>Se você tem um projeto interessante ou uma vaga que possa ser a cara certa para mim, não hesite em entrar em contato!</p>
+            <a href="mailto:kauaadias2008@gmail.com" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:1.5rem;">
+              <span>Enviar Email</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p>&copy; 2026 Kauã Dias. <span style="color: #00bfff;">Me segue no github! -></span></p>
+        <div class="footer-links">
+          <a href="https://github.com/kaz1nzx" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/kauanogueiraa/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
